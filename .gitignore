@@ -1,4 +1,7 @@
 
+# dependencies
+node_modules/
+
 # Playwright
 node_modules/
 /test-results/
@@ -6,3 +9,26 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# build output
+dist/
+build/
+
+# logs
+*.log
+
+# environment files
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/  
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# coverage
+coverage/
+

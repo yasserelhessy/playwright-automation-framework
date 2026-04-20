@@ -1,0 +1,18 @@
+{
+  "name": "playwright-cucumber-ts",
+  "version": "1.0.0",
+  "description": "A sample project demonstrating the use of Playwright with Cucumber and Type",
+"scripts": {
+  "cucumberWithTS": "cucumber-js src/features/*.feature --require-module ts-node/register --require src/support/**/*.ts --require src/step-definitions/**/*.ts --require src/utils/cucumber-timeout.ts"
+},
+  "dependencies": {
+    "playwright": "^1.58.2"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.6.0",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}

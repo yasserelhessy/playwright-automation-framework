@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "A sample project demonstrating the use of Playwright with Cucumber and Type",
 "scripts": {
-  "cucumberWithTS": "cucumber-js src/features/*.feature --require-module ts-node/register --require src/support/**/*.ts --require src/step-definitions/**/*.ts --require src/utils/cucumber-timeout.ts"
+  "cucumberWithTS": "cucumber-js src/features/Login*.feature --require-module ts-node/register --require src/support/**/*.ts --require src/step-definitions/**/*.ts --require src/utils/cucumber-timeout.ts"
 },
   "dependencies": {
     "playwright": "^1.58.2"

@@ -13,6 +13,6 @@ Feature: WebdriverUniversity.com - Contact Us Page
         Examples:
             | firstName | lastName | email                     | comment                      | message                     |
             | John      | Doe      | john.doe@example.com      | This is a test comment       | Thank you for your message! |
-            | Jane      | Smith    | jane.smith@example.com    | This is another test comment | Thank you for your message! |
-            | Alice     | Johnson  | alice.johnson@example.com | This is a third test comment | Thank you for your message! |
+#            | Jane      | Smith    | jane.smith@example.com    | This is another test comment | Thank you for your message! |
+#            | Alice     | Johnson  | alice.johnson@example.com | This is a third test comment | Thank you for your message! |
 

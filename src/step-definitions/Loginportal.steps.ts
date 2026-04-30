@@ -1,6 +1,13 @@
 import { Given, When, Then } from '@cucumber/cucumber';
 import { expect, type Dialog } from '@playwright/test';
+
 let alertMessage: string;
+
+Given('I navigate to the WebdriverUniversity Login_Portal page', async function (): Promise<void> {
+    await this.page.goto('https://www.webdriveruniversity.com/Login-Portal/index.html');
+    console.log('Step: Navigating to Login Portal page');
+});
+
 Then('I switch to the Login Portal page', async function () {
     console.log('Step: On Login Portal page');
 });
@@ -20,7 +27,7 @@ Then('I click the Login button', async function () {
         // console.log('Alert message:', alertMessage);
         await dialog.accept();
     });
-    await this.page.getByRole('button', { name: 'Login' }).click({force: true});//force click to bypass any potential issues with the button being covered or not interactable
+    await this.page.getByRole('button', { name: 'Login' }).click({ force: true });//force click to bypass any potential issues with the button being covered or not interactable
     console.log('Step: Clicked Login');
 });
 
